@@ -1,0 +1,15 @@
+{
+  "originHash" : "a0f31a364b7e4d17dcc8878264b7475c4efd6024ee086c9d9a7cf6621e26c447",
+  "pins" : [
+    {
+      "identity" : "gigya-swift-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SAP/gigya-swift-sdk",
+      "state" : {
+        "revision" : "e97274cf359d605d69c8ac75f37f04f68683399b",
+        "version" : "1.8.4"
+      }
+    }
+  ],
+  "version" : 3
+}

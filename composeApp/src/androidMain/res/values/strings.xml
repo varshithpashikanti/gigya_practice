@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Gigya_trial</string>
+
+
+    <string name="google_client_id">325555947899-q9bnh9flf8c15v4glk7u4ked4400icad.apps.googleusercontent.com</string>
+
+<!--    hm-->
+<!--    <string name="google_client_id">703753487162-uaa4vhk2ei7b8m8842m97gtq51tgn627.apps.googleusercontent.com</string>-->
+<!--    703753487162-a019ggv798agaeker8shsecs2ci2m4nf.apps.googleusercontent.com-->
+</resources>
